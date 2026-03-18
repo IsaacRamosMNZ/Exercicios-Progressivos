@@ -1,0 +1,2 @@
+<?php
+$nomeSistema = 'Sistema Escolar';

@@ -1,0 +1,14 @@
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    background: linear-gradient(180deg, #fafaf9, #e7e5e4);
+}
+
+.container {
+    width: min(90%, 520px);
+    margin: 50px auto;
+    background: #ffffff;
+    border: 1px solid #d6d3d1;
+    padding: 20px;
+    border-radius: 8px;
+}

@@ -1,0 +1,1 @@
+<p class="rodape">Sistema desenvolvido em PHP</p>
